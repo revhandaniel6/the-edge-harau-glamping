@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" role="img" aria-label="Swastamita (A) Tent (gambar sementara)">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0f1d2b"/><stop offset="1" stop-color="#2b3b4a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="840" fill="url(#sky)"/>
+  <path d="M0 520 L0 150 L120 110 L210 180 L260 470 Z" fill="#24402c" opacity="0.9"/>
+  <path d="M1200 520 L1200 120 L1080 90 L990 160 L930 480 Z" fill="#24402c" opacity="0.9"/>
+  <path d="M140 520 L250 230 L330 260 L380 520 Z" fill="#1d3324" opacity="0.6"/>
+  <path d="M0 560 Q300 500 600 540 T1200 530 L1200 840 L0 840 Z" fill="#1f3a26"/>
+  <circle cx="420" cy="80" r="2" fill="#fff" opacity="0.8"/>
+  <circle cx="520" cy="140" r="2" fill="#fff" opacity="0.8"/>
+  <circle cx="640" cy="60" r="2" fill="#fff" opacity="0.8"/>
+  <circle cx="760" cy="120" r="2" fill="#fff" opacity="0.8"/>
+  <circle cx="860" cy="70" r="2" fill="#fff" opacity="0.8"/>
+  <circle cx="300" cy="60" r="2" fill="#fff" opacity="0.8"/>
+  <circle cx="700" cy="200" r="2" fill="#fff" opacity="0.8"/>
+  <g>
+    <path d="M380 680 L600.0 340.0 L820.0 680 Z" fill="#E8DCC4" stroke="#8B5E3C" stroke-width="8.0"/>
+    <path d="M600.0 340.0 L540.0 680 L660.0 680 Z" fill="#3a2a1d" opacity="0.75"/>
+    <rect x="340.0" y="680" width="520.0" height="28.0" fill="#8B5E3C"/>
+    <circle cx="600.0" cy="493.0" r="18.0" fill="#F2B544"/>
+  </g>
+  <rect x="40" y="730" width="560" height="74" rx="14" fill="#1d231e" opacity="0.72"/>
+  <text x="64" y="774" font-family="Georgia, serif" font-size="30" font-weight="700" fill="#F6F0E4">Swastamita (A) Tent</text>
+  <text x="64" y="796" font-family="Arial, sans-serif" font-size="16" fill="#F2B544">FOTO SEMENTARA · ganti dengan foto asli</text>
+</svg>

@@ -11,6 +11,40 @@ Website siap-deploy untuk **The Edge Harau Glamping** (Lembah Harau, Lima Puluh 
 
 ---
 
+## Versi GitHub Pages (statis)
+
+Selain versi lengkap (Next.js + Supabase + Vercel), repo ini punya **versi statis** di folder `docs/`.
+Versi ini bisa online **gratis lewat GitHub Pages** tanpa database dan tanpa Vercel.
+
+Alamatnya nanti: **https://revhandaniel6.github.io/the-edge-harau-glamping/**
+
+**Isi versi statis:** Beranda, Tenda & Layanan (filter kategori + pencarian), halaman detail, Galeri (filter + perbesar foto), Tentang, Reservasi, dan Kontak (peta, jam buka, status buka/tutup WIB).
+
+**Bedanya dengan versi lengkap:**
+- **Tidak ada database dan tidak ada dashboard admin/login.**
+- Formulir reservasi **tidak disimpan** di website. Setelah diisi, tamu diarahkan ke WhatsApp `0812-2000-2301` dengan pesan berisi kode reservasi, tanggal, jumlah malam, dan estimasi total. Reservasi baru sah setelah dibalas lewat WhatsApp.
+
+### Cara menyalakan GitHub Pages
+1. Repo harus **Public** (GitHub Pages gratis hanya untuk repo publik): **Settings → General →** paling bawah **Danger Zone → Change visibility → Make public**.
+2. Buka **Settings → Pages**.
+3. Di **Build and deployment → Source**, pilih **Deploy from a branch**.
+4. Branch: pilih **main**, folder: pilih **/docs**, lalu klik **Save**.
+5. Tunggu 1–3 menit, lalu buka https://revhandaniel6.github.io/the-edge-harau-glamping/ (refresh jika belum muncul).
+
+File `.env` tidak ada di GitHub, jadi repo publik tidak membocorkan password.
+
+### Cara mengubah harga, teks, nomor, dan foto
+Semua data versi statis ada di satu file: **`docs/assets/data.js`**.
+1. Buka file itu di GitHub, klik ikon **pensil (Edit)**.
+2. Ubah angkanya, misalnya `priceWeekday: 450000` (tulis tanpa titik).
+3. Klik **Commit changes**. Website ter-update otomatis dalam 1–3 menit.
+
+Untuk mengganti foto: upload foto (`.jpg`/`.webp`, < 300 KB) ke folder `docs/images/`, lalu ubah nilai `image:` di `data.js`, misalnya `image: "images/jenggala-asli.jpg"`. Gunakan foto milik The Edge Harau sendiri atau yang sudah diizinkan pemiliknya.
+
+> Versi statis tidak memakai file lain di luar folder `docs/`. Mengubah `docs/` tidak memengaruhi versi Next.js, dan sebaliknya.
+
+---
+
 ## 1. Fitur
 
 **Halaman publik**

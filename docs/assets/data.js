@@ -1,0 +1,194 @@
+/*
+ * DATA WEBSITE THE EDGE HARAU GLAMPING (versi GitHub Pages)
+ * ----------------------------------------------------------
+ * Ubah harga, teks, nomor, dan foto di file ini saja.
+ * - Harga ditulis angka biasa tanpa titik, contoh: 450000
+ * - Jika harga belum pasti, isi priceWeekday/priceWeekend dengan null dan tulis priceLabel.
+ * - Setelah diubah, simpan (Commit changes) di GitHub. Website ter-update dalam 1-2 menit.
+ */
+window.SITE_DATA = {
+  business: {
+    name: "The Edge Harau Glamping",
+    tagline: "Glamping mewah di kaki tebing Lembah Harau",
+    description:
+      "The Edge Harau Glamping adalah penginapan glamping dengan 17 tenda mewah di Lembah Harau, Kabupaten Lima Puluh Kota, Sumatera Barat. Tenda-tenda kami berdiri di antara tebing cadas setinggi ±150 meter, dekat aliran sungai, dengan udara yang sejuk dan suasana yang tenang — cocok untuk keluarga, pasangan, komunitas, sampai gathering kantor.",
+    address:
+      "Lubuak Limpato, Jl. Lembah Harau, Tarantang, Kec. Harau, Kab. Lima Puluh Kota, Sumatera Barat 26271",
+    mapsShareUrl: "https://share.google/BEQgas2Nf5d3PMVFT",
+    mapsListingUrl:
+      "https://www.google.com/maps/place/The+Edge+Harau+Glamping/@-0.1048199,100.6659177,3z/data=!4m9!3m8!1s0x2e2aada14ccfaedf:0x11f1b64f87898dac!5m2!4m1!1i2!8m2!3d-0.1048199!4d100.6659177!16s%2Fg%2F11sfr8rdz3?hl=id&entry=ttu&g_ep=EgoyMDI2MTIwNi4wIKXMDSoASAFQAw%3D%3D",
+    latitude: -0.1048199,
+    longitude: 100.6659177,
+    whatsapp1: "081220002301", // nomor tujuan reservasi
+    whatsapp2: "081220002302",
+    instagramUrl: "https://www.instagram.com/theedgeharau/",
+    tiktokUrl: "https://www.tiktok.com/@theedgeharauglamping",
+    checkInTime: "14.00",
+    checkOutTime: "12.00",
+    receptionNote: "Resepsionis 24 jam",
+    googleRating: "4,5",
+    googleReviewCount: 590,
+    priceDisclaimer: "Harga dapat berubah, konfirmasi via WhatsApp."
+  },
+
+  categories: [
+    { slug: "tenda", name: "Tenda" },
+    { slug: "paket-kuliner", name: "Paket & Kuliner" },
+    { slug: "aktivitas", name: "Aktivitas" }
+  ],
+
+  products: [
+    {
+      slug: "jenggala-tent",
+      name: "Jenggala Tent",
+      category: "tenda",
+      shortDescription: "Tenda A-frame untuk 2–3 orang dengan kasur double dan kamar mandi pribadi.",
+      description:
+        "Jenggala Tent adalah tenda A-frame yang hangat dan nyaman untuk pasangan atau keluarga kecil. Di dalamnya ada kasur double, kamar mandi pribadi, Wi-Fi, serta perlengkapan teh dan kopi. Dari teras tenda, Anda bisa langsung menikmati pemandangan tebing Lembah Harau.",
+      priceWeekday: 450000,
+      priceWeekend: 550000,
+      priceLabel: null,
+      capacity: 3,
+      features: ["Kapasitas 2–3 orang", "Kasur double", "Kamar mandi pribadi", "Wi-Fi", "Teh & kopi"],
+      image: "images/tenda-jenggala.svg",
+      imageAlt: "Ilustrasi sementara Jenggala Tent di Lembah Harau",
+      featured: true,
+      bookable: true
+    },
+    {
+      slug: "saujana-tent",
+      name: "Saujana Tent",
+      category: "tenda",
+      shortDescription: "Tenda lebih lega untuk maksimal 4 orang, dengan kamar mandi pribadi.",
+      description:
+        "Saujana Tent menawarkan ruang yang lebih lega untuk maksimal 4 orang. Cocok untuk keluarga atau rombongan kecil yang ingin menginap nyaman dengan kamar mandi pribadi dan Wi-Fi, dikelilingi suasana alam Lembah Harau.",
+      priceWeekday: 550000,
+      priceWeekend: 650000,
+      priceLabel: null,
+      capacity: 4,
+      features: ["Maksimal 4 orang", "Kamar mandi pribadi", "Wi-Fi"],
+      image: "images/tenda-saujana.svg",
+      imageAlt: "Ilustrasi sementara Saujana Tent di Lembah Harau",
+      featured: true,
+      bookable: true
+    },
+    {
+      slug: "sahamparan-tent",
+      name: "Sahamparan Tent",
+      category: "tenda",
+      shortDescription: "Tenda keluarga untuk maksimal 6 orang.",
+      description:
+        "Sahamparan Tent adalah tenda keluarga untuk maksimal 6 orang. Pilihan tepat untuk liburan bersama keluarga besar atau teman-teman. Harga mulai sekitar Rp700.000 per malam — silakan konfirmasi tarif terbaru melalui WhatsApp.",
+      priceWeekday: 700000, // dipakai untuk estimasi total
+      priceWeekend: null,
+      priceLabel: "Mulai ±Rp700.000 / malam",
+      capacity: 6,
+      features: ["Maksimal 6 orang", "Tenda keluarga"],
+      image: "images/tenda-sahamparan.svg",
+      imageAlt: "Ilustrasi sementara Sahamparan Tent untuk keluarga",
+      featured: true,
+      bookable: true
+    },
+    {
+      slug: "swastamita-a-tent",
+      name: "Swastamita (A) Tent",
+      category: "tenda",
+      shortDescription: "Tenda premium dengan kamar mandi pribadi dan Wi-Fi.",
+      description:
+        "Swastamita (A) Tent adalah pilihan tenda premium kami. Nikmati pengalaman menginap paling istimewa dengan kamar mandi pribadi, Wi-Fi, dan pemandangan tebing Lembah Harau yang megah.",
+      priceWeekday: 1000000,
+      priceWeekend: 1200000,
+      priceLabel: null,
+      capacity: null, // kapasitas belum dikonfirmasi
+      features: ["Tenda premium", "Kamar mandi pribadi", "Wi-Fi"],
+      image: "images/tenda-swastamita.svg",
+      imageAlt: "Ilustrasi sementara Swastamita (A) Tent premium",
+      featured: true,
+      bookable: true
+    },
+    {
+      slug: "paket-bbq",
+      name: "Paket BBQ",
+      category: "paket-kuliner",
+      shortDescription: "BBQ yang disiapkan langsung oleh staf di depan tenda Anda.",
+      description:
+        "Lengkapi malam Anda dengan Paket BBQ yang disiapkan langsung di depan tenda. Cocok dinikmati bersama keluarga atau teman sambil menikmati udara malam Lembah Harau. Tanyakan pilihan paket dan harganya melalui WhatsApp.",
+      priceWeekday: null,
+      priceWeekend: null,
+      priceLabel: "Tanyakan harga via WhatsApp",
+      capacity: null,
+      features: ["Disiapkan di depan tenda", "Cocok untuk keluarga & rombongan"],
+      image: "images/bbq.svg",
+      imageAlt: "Ilustrasi sementara paket BBQ di depan tenda",
+      featured: false,
+      bookable: false
+    },
+    {
+      slug: "kafe-restoran",
+      name: "Kafe & Restoran",
+      category: "paket-kuliner",
+      shortDescription: "Makanan dan minuman di area glamping — salah satu favorit tamu: nasi goreng.",
+      description:
+        "Kafe dan restoran kami menyediakan makanan dan minuman untuk tamu. Salah satu menu yang sering disebut tamu adalah nasi goreng. Tanyakan menu lengkap melalui WhatsApp atau langsung di resepsionis.",
+      priceWeekday: null,
+      priceWeekend: null,
+      priceLabel: "Lihat menu di lokasi",
+      capacity: null,
+      features: ["Makanan & minuman", "Menu favorit: nasi goreng"],
+      image: "images/kafe.svg",
+      imageAlt: "Ilustrasi sementara kafe di The Edge Harau Glamping",
+      featured: false,
+      bookable: false
+    },
+    {
+      slug: "aktivitas-alam",
+      name: "Aktivitas Alam",
+      category: "aktivitas",
+      shortDescription: "Api unggun, ATV, sepeda, dan perahu karet di sekitar Lembah Harau.",
+      description:
+        "Isi liburan Anda dengan berbagai aktivitas: api unggun di malam hari, ATV, bersepeda, hingga perahu karet. Ketersediaan dan biaya tiap aktivitas dapat ditanyakan melalui WhatsApp.",
+      priceWeekday: null,
+      priceWeekend: null,
+      priceLabel: "Tanyakan harga via WhatsApp",
+      capacity: null,
+      features: ["Api unggun", "ATV", "Sepeda", "Perahu karet"],
+      image: "images/api-unggun.svg",
+      imageAlt: "Ilustrasi sementara api unggun di malam hari",
+      featured: false,
+      bookable: false
+    }
+  ],
+
+  // Galeri: ganti "image" dengan foto asli, mis. "images/foto/tenda-1.jpg"
+  gallery: [
+    { title: "Deretan tenda glamping", alt: "Foto sementara deretan tenda glamping", image: "images/tenda-jenggala.svg", category: "Tenda" },
+    { title: "Tebing cadas Lembah Harau", alt: "Foto sementara tebing cadas Lembah Harau", image: "images/tebing.svg", category: "Alam" },
+    { title: "Api unggun malam hari", alt: "Foto sementara api unggun malam hari", image: "images/api-unggun.svg", category: "Aktivitas" },
+    { title: "Kolam renang", alt: "Foto sementara kolam renang", image: "images/kolam.svg", category: "Fasilitas" },
+    { title: "Interior tenda", alt: "Foto sementara interior tenda dengan kasur", image: "images/interior.svg", category: "Tenda" },
+    { title: "BBQ di depan tenda", alt: "Foto sementara BBQ di depan tenda", image: "images/bbq.svg", category: "Kuliner" },
+    { title: "Tenda keluarga", alt: "Foto sementara tenda keluarga", image: "images/tenda-sahamparan.svg", category: "Tenda" },
+    { title: "Aliran sungai", alt: "Foto sementara aliran sungai dekat tenda", image: "images/sungai.svg", category: "Alam" }
+  ],
+
+  // Jam buka resepsionis per hari (0 = Minggu ... 6 = Sabtu)
+  // Contoh jam terbatas: { day: 1, open: "08:00", close: "22:00" }; tutup: { day: 1, closed: true }
+  hours: [
+    { day: 0, is24h: true },
+    { day: 1, is24h: true },
+    { day: 2, is24h: true },
+    { day: 3, is24h: true },
+    { day: 4, is24h: true },
+    { day: 5, is24h: true },
+    { day: 6, is24h: true }
+  ],
+
+  highlights: [
+    { title: "View tebing ±150 m", text: "Tenda menghadap langsung tebing cadas Lembah Harau yang megah." },
+    { title: "Tenda mewah & bersih", text: "Kasur nyaman dan kamar mandi pribadi dengan air panas." },
+    { title: "Sejuk dekat sungai", text: "Berada dekat aliran sungai dengan udara pegunungan yang sejuk." },
+    { title: "Fasilitas lengkap", text: "Kolam renang, area piknik, dan parkir gratis." },
+    { title: "Staf ramah", text: "BBQ disiapkan langsung oleh staf di depan tenda Anda." },
+    { title: "Untuk semua rombongan", text: "Cocok untuk keluarga, pasangan, komunitas, hingga gathering kantor." }
+  ]
+};

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" role="img" aria-label="Sahamparan Tent (gambar sementara)">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bfe0e8"/><stop offset="1" stop-color="#f2e8d2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="840" fill="url(#sky)"/>
+  <path d="M0 520 L0 150 L120 110 L210 180 L260 470 Z" fill="#6b4f3a" opacity="0.9"/>
+  <path d="M1200 520 L1200 120 L1080 90 L990 160 L930 480 Z" fill="#6b4f3a" opacity="0.9"/>
+  <path d="M140 520 L250 230 L330 260 L380 520 Z" fill="#8b5e3c" opacity="0.6"/>
+  <path d="M0 560 Q300 500 600 540 T1200 530 L1200 840 L0 840 Z" fill="#4f7d4a"/>
+  <g>
+    <path d="M250 660 L404.0 422.0 L558.0 660 Z" fill="#E8DCC4" stroke="#8B5E3C" stroke-width="5.6"/>
+    <path d="M404.0 422.0 L362.0 660 L446.0 660 Z" fill="#3a2a1d" opacity="0.75"/>
+    <rect x="222.0" y="660" width="364.0" height="19.599999999999998" fill="#8B5E3C"/>
+    <circle cx="404.0" cy="529.1" r="12.6" fill="#F2B544"/>
+  </g>  <g>
+    <path d="M620 670 L796.0 398.0 L972.0 670 Z" fill="#E8DCC4" stroke="#8B5E3C" stroke-width="6.4"/>
+    <path d="M796.0 398.0 L748.0 670 L844.0 670 Z" fill="#3a2a1d" opacity="0.75"/>
+    <rect x="588.0" y="670" width="416.0" height="22.400000000000002" fill="#8B5E3C"/>
+    <circle cx="796.0" cy="520.4" r="14.4" fill="#F2B544"/>
+  </g>
+  <rect x="40" y="730" width="560" height="74" rx="14" fill="#1d231e" opacity="0.72"/>
+  <text x="64" y="774" font-family="Georgia, serif" font-size="30" font-weight="700" fill="#F6F0E4">Sahamparan Tent</text>
+  <text x="64" y="796" font-family="Arial, sans-serif" font-size="16" fill="#F2B544">FOTO SEMENTARA · ganti dengan foto asli</text>
+</svg>

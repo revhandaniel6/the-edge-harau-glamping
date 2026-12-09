@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://revhandaniel6.github.io/the-edge-harau-glamping/sitemap.xml
