@@ -1,0 +1,143 @@
+// Skema database The Edge Harau Glamping
+// DATABASE_URL  = koneksi pooled Supabase (port 6543, untuk aplikasi)
+// DIRECT_URL    = koneksi langsung Supabase (port 5432, untuk migrasi)
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+enum OrderStatus {
+  BARU
+  DIPROSES
+  SELESAI
+  BATAL
+}
+
+model User {
+  id           String   @id @default(cuid())
+  email        String   @unique
+  name         String
+  passwordHash String
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model Category {
+  id          String    @id @default(cuid())
+  name        String
+  slug        String    @unique
+  description String?
+  sortOrder   Int       @default(0)
+  products    Product[]
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+}
+
+model Product {
+  id               String   @id @default(cuid())
+  name             String
+  slug             String   @unique
+  categoryId       String
+  category         Category @relation(fields: [categoryId], references: [id], onDelete: Restrict)
+  shortDescription String
+  description      String
+  priceWeekday     Int?
+  priceWeekend     Int?
+  priceLabel       String?
+  capacity         Int?
+  features         String[] @default([])
+  imageUrl         String
+  imageAlt         String
+  isFeatured       Boolean  @default(false)
+  isActive         Boolean  @default(true)
+  isBookable       Boolean  @default(false)
+  sortOrder        Int      @default(0)
+  orders           Order[]
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+
+  @@index([categoryId])
+  @@index([isActive, sortOrder])
+}
+
+model GalleryImage {
+  id        String   @id @default(cuid())
+  title     String
+  alt       String
+  imageUrl  String
+  category  String   @default("Umum")
+  sortOrder Int      @default(0)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+// dayOfWeek: 0 = Minggu, 1 = Senin, ... 6 = Sabtu
+model OpeningHour {
+  id        String  @id @default(cuid())
+  dayOfWeek Int     @unique
+  openTime  String  @default("00:00")
+  closeTime String  @default("23:59")
+  is24h     Boolean @default(false)
+  isClosed  Boolean @default(false)
+}
+
+model BusinessInfo {
+  id                Int      @id @default(1)
+  name              String
+  tagline           String
+  description       String
+  address           String
+  mapsShareUrl      String
+  mapsListingUrl    String
+  latitude          Float
+  longitude         Float
+  whatsapp1         String
+  whatsapp2         String?
+  instagramUrl      String?
+  tiktokUrl         String?
+  checkInTime       String   @default("14:00")
+  checkOutTime      String   @default("12:00")
+  receptionNote     String   @default("Resepsionis 24 jam")
+  googleRating      Float?
+  googleReviewCount Int?
+  priceDisclaimer   String
+  updatedAt         DateTime @updatedAt
+}
+
+model Order {
+  id             String      @id @default(cuid())
+  code           String      @unique
+  name           String
+  phone          String
+  email          String?
+  productId      String
+  product        Product     @relation(fields: [productId], references: [id], onDelete: Restrict)
+  checkIn        DateTime    @db.Date
+  checkOut       DateTime    @db.Date
+  nights         Int
+  guests         Int
+  units          Int         @default(1)
+  estimatedTotal Int
+  notes          String?
+  status         OrderStatus @default(BARU)
+  createdAt      DateTime    @default(now())
+  updatedAt      DateTime    @updatedAt
+
+  @@index([createdAt])
+  @@index([status])
+}
+
+// Pencatat percobaan untuk rate limit formulir (aman untuk serverless Vercel)
+model RateLimitHit {
+  id        String   @id @default(cuid())
+  key       String
+  createdAt DateTime @default(now())
+
+  @@index([key, createdAt])
+}
