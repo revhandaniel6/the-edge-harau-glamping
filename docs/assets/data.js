@@ -118,8 +118,8 @@ window.SITE_DATA = {
       priceLabel: "Tanyakan harga via WhatsApp",
       capacity: null,
       features: ["Disiapkan di depan tenda", "Cocok untuk keluarga & rombongan"],
-      image: "images/bbq.svg",
-      imageAlt: "Ilustrasi sementara paket BBQ di depan tenda",
+      image: "images/foto/bbq.svg",
+      imageAlt: "Nampan isian BBQ siap dibakar di The Edge Harau",
       featured: false,
       bookable: false
     },
@@ -169,7 +169,7 @@ window.SITE_DATA = {
     { title: "Tenda dan tebing Harau", alt: "Halaman rumput, area api unggun, dan tenda dengan tebing Harau di belakang", image: "images/foto/tenda-tebing.svg", category: "Tenda", credit: "@ey.zzptri" },
     { title: "Interior tenda", alt: "Interior tenda dengan satu kasur besar dan dua kasur single berkepala jok kulit", image: "images/foto/interior-tenda.svg", category: "Tenda", credit: "Trisnanto Yuono (Google Maps)" },
     { title: "Kolam renang", alt: "Foto sementara kolam renang", image: "images/kolam.svg", category: "Fasilitas", credit: "" },
-    { title: "BBQ di depan tenda", alt: "Foto sementara BBQ di depan tenda", image: "images/bbq.svg", category: "Kuliner", credit: "" }
+    { title: "Paket BBQ", alt: "Nampan isian BBQ: sate, jagung, sosis, dan seafood siap dibakar", image: "images/foto/bbq.svg", category: "Kuliner", credit: "jelajahsumatra.com" }
   ],
 
   // Jam buka resepsionis per hari (0 = Minggu ... 6 = Sabtu)
