@@ -42,16 +42,16 @@ window.SITE_DATA = {
       slug: "jenggala-tent",
       name: "Jenggala Tent",
       category: "tenda",
-      shortDescription: "Tenda A-frame untuk 2–3 orang dengan kasur double dan kamar mandi pribadi.",
+      shortDescription: "Tenda A-frame untuk hingga 3 orang, double bed, kamar mandi dalam, termasuk sarapan 2 orang.",
       description:
-        "Jenggala Tent adalah tenda A-frame yang hangat dan nyaman untuk pasangan atau keluarga kecil. Di dalamnya ada kasur double, kamar mandi pribadi, Wi-Fi, serta perlengkapan teh dan kopi. Dari teras tenda, Anda bisa langsung menikmati pemandangan tebing Lembah Harau.",
+        "Jenggala Tent adalah tenda A-frame yang hangat dan nyaman untuk pasangan atau keluarga kecil. Di dalamnya ada 1 double bed 180×200, kamar mandi di dalam tenda, Wi-Fi gratis, kettle, air mineral, dan tea table. Harga sudah termasuk sarapan untuk 2 orang. Dari teras tenda, Anda bisa langsung menikmati pemandangan tebing Lembah Harau.",
       priceWeekday: 450000,
       priceWeekend: 550000,
       priceLabel: null,
       capacity: 3,
-      features: ["Kapasitas 2–3 orang", "Kasur double", "Kamar mandi pribadi", "Wi-Fi", "Teh & kopi"],
-      image: "images/tenda-jenggala.svg",
-      imageAlt: "Ilustrasi sementara Jenggala Tent di Lembah Harau",
+      features: ["Kapasitas hingga 3 orang", "1 double bed 180×200", "Sarapan 2 orang", "Kamar mandi di dalam tenda", "Wi-Fi gratis", "Kettle, air mineral, teh"],
+      image: "images/foto/tenda-tebing.svg",
+      imageAlt: "Foto suasana area tenda The Edge Harau Glamping (bukan foto khusus tipe tenda ini)",
       featured: true,
       bookable: true
     },
@@ -67,8 +67,8 @@ window.SITE_DATA = {
       priceLabel: null,
       capacity: 4,
       features: ["Maksimal 4 orang", "Kamar mandi pribadi", "Wi-Fi"],
-      image: "images/tenda-saujana.svg",
-      imageAlt: "Ilustrasi sementara Saujana Tent di Lembah Harau",
+      image: "images/foto/deretan-tenda.svg",
+      imageAlt: "Foto suasana area tenda The Edge Harau Glamping (bukan foto khusus tipe tenda ini)",
       featured: true,
       bookable: true
     },
@@ -76,16 +76,16 @@ window.SITE_DATA = {
       slug: "sahamparan-tent",
       name: "Sahamparan Tent",
       category: "tenda",
-      shortDescription: "Tenda keluarga untuk maksimal 6 orang.",
+      shortDescription: "Tenda keluarga untuk hingga 6 orang, termasuk sarapan 4 orang.",
       description:
-        "Sahamparan Tent adalah tenda keluarga untuk maksimal 6 orang. Pilihan tepat untuk liburan bersama keluarga besar atau teman-teman. Harga mulai sekitar Rp700.000 per malam — silakan konfirmasi tarif terbaru melalui WhatsApp.",
-      priceWeekday: 700000, // dipakai untuk estimasi total
-      priceWeekend: null,
-      priceLabel: "Mulai ±Rp700.000 / malam",
+        "Sahamparan Tent adalah tenda keluarga untuk maksimal 6 orang. Pilihan tepat untuk liburan bersama keluarga besar atau teman-teman. Dilengkapi 2 double bed, kamar mandi di dalam tenda, dispenser, tea table, dan Wi-Fi. Harga sudah termasuk sarapan untuk 4 orang.",
+      priceWeekday: 800000,
+      priceWeekend: 900000,
+      priceLabel: null,
       capacity: 6,
-      features: ["Maksimal 6 orang", "Tenda keluarga"],
-      image: "images/tenda-sahamparan.svg",
-      imageAlt: "Ilustrasi sementara Sahamparan Tent untuk keluarga",
+      features: ["Kapasitas hingga 6 orang", "2 double bed", "Sarapan 4 orang", "Kamar mandi di dalam tenda", "Wi-Fi", "Dispenser"],
+      image: "images/foto/tenda-malam.svg",
+      imageAlt: "Foto suasana area tenda The Edge Harau Glamping (bukan foto khusus tipe tenda ini)",
       featured: true,
       bookable: true
     },
@@ -101,8 +101,8 @@ window.SITE_DATA = {
       priceLabel: null,
       capacity: null, // kapasitas belum dikonfirmasi
       features: ["Tenda premium", "Kamar mandi pribadi", "Wi-Fi"],
-      image: "images/tenda-swastamita.svg",
-      imageAlt: "Ilustrasi sementara Swastamita (A) Tent premium",
+      image: "images/foto/dek-pemandangan.svg",
+      imageAlt: "Foto suasana area tenda The Edge Harau Glamping (bukan foto khusus tipe tenda ini)",
       featured: true,
       bookable: true
     },
@@ -152,23 +152,23 @@ window.SITE_DATA = {
       priceLabel: "Tanyakan harga via WhatsApp",
       capacity: null,
       features: ["Api unggun", "ATV", "Sepeda", "Perahu karet"],
-      image: "images/api-unggun.svg",
-      imageAlt: "Ilustrasi sementara api unggun di malam hari",
+      image: "images/foto/api-unggun.svg",
+      imageAlt: "Api unggun dan deretan tenda dengan tebing Lembah Harau",
       featured: false,
       bookable: false
     }
   ],
 
-  // Galeri: ganti "image" dengan foto asli, mis. "images/foto/tenda-1.jpg"
+  // Galeri: foto asli dari pengunjung di Google Maps (sumber tercantum di "credit")
   gallery: [
-    { title: "Deretan tenda glamping", alt: "Foto sementara deretan tenda glamping", image: "images/tenda-jenggala.svg", category: "Tenda" },
-    { title: "Tebing cadas Lembah Harau", alt: "Foto sementara tebing cadas Lembah Harau", image: "images/tebing.svg", category: "Alam" },
-    { title: "Api unggun malam hari", alt: "Foto sementara api unggun malam hari", image: "images/api-unggun.svg", category: "Aktivitas" },
-    { title: "Kolam renang", alt: "Foto sementara kolam renang", image: "images/kolam.svg", category: "Fasilitas" },
-    { title: "Interior tenda", alt: "Foto sementara interior tenda dengan kasur", image: "images/interior.svg", category: "Tenda" },
-    { title: "BBQ di depan tenda", alt: "Foto sementara BBQ di depan tenda", image: "images/bbq.svg", category: "Kuliner" },
-    { title: "Tenda keluarga", alt: "Foto sementara tenda keluarga", image: "images/tenda-sahamparan.svg", category: "Tenda" },
-    { title: "Aliran sungai", alt: "Foto sementara aliran sungai dekat tenda", image: "images/sungai.svg", category: "Alam" }
+    { title: "Tenda menyala di bawah tebing", alt: "Tenda glamping menyala di malam hari di bawah tebing Lembah Harau", image: "images/foto/tenda-malam.svg", category: "Tenda", credit: "@_ajrhy" },
+    { title: "Deretan tenda glamping", alt: "Deretan tenda glamping dengan tebing hijau di belakangnya", image: "images/foto/deretan-tenda.svg", category: "Tenda", credit: "@basyirunadzir" },
+    { title: "Tebing berkabut di pagi hari", alt: "Tebing Lembah Harau berkabut di atas halaman rumput dan deretan tenda", image: "images/foto/tebing-berkabut.svg", category: "Alam", credit: "@vinniafriyanti" },
+    { title: "Dek pemandangan", alt: "Dek pemandangan menghadap deretan tenda dan perbukitan Harau", image: "images/foto/dek-pemandangan.svg", category: "Alam", credit: "@inchestg_" },
+    { title: "Area api unggun", alt: "Area api unggun dengan bangku di depan deretan tenda", image: "images/foto/api-unggun.svg", category: "Aktivitas", credit: "@inggridmeijer" },
+    { title: "Tenda dan tebing Harau", alt: "Halaman rumput, area api unggun, dan tenda dengan tebing Harau di belakang", image: "images/foto/tenda-tebing.svg", category: "Tenda", credit: "@ey.zzptri" },
+    { title: "Kolam renang", alt: "Foto sementara kolam renang", image: "images/kolam.svg", category: "Fasilitas", credit: "" },
+    { title: "BBQ di depan tenda", alt: "Foto sementara BBQ di depan tenda", image: "images/bbq.svg", category: "Kuliner", credit: "" }
   ],
 
   // Jam buka resepsionis per hari (0 = Minggu ... 6 = Sabtu)

@@ -213,7 +213,7 @@
     var msg = "Halo " + B.name + ", saya ingin bertanya tentang " + p.name + ".";
     box.innerHTML =
       '<nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Beranda</a> / <a href="produk.html">Tenda &amp; Layanan</a> / <span aria-current="page">' + esc(p.name) + "</span></nav>" +
-      '<div class="detail"><div><img src="' + esc(p.image) + '" alt="' + esc(p.imageAlt) + '" width="1200" height="840"><p class="placeholder-note">Foto sementara — akan diganti foto asli.</p></div>' +
+      '<div class="detail"><div><img src="' + esc(p.image) + '" alt="' + esc(p.imageAlt) + '" width="1200" height="840"><p class="placeholder-note">' + (p.image.indexOf("images/foto/") === 0 ? "Foto suasana area The Edge Harau dari pengunjung (Google Maps), bukan foto khusus tipe ini." : "Foto sementara — akan diganti foto asli.") + '</p></div>' +
       '<div><p class="meta">' + metaLine(p) + '</p><h1 class="section-title">' + esc(p.name) + "</h1>" +
       '<p style="margin-top:1rem">' + esc(p.description) + "</p>" +
       (p.features && p.features.length ? "<ul>" + p.features.map(function (f) { return "<li>" + esc(f) + "</li>"; }).join("") + "</ul>" : "") +
@@ -234,7 +234,7 @@
     function render() {
       visible = D.gallery.filter(function (g) { return !current || g.category === current; });
       grid.innerHTML = visible.map(function (g, i) {
-        return '<button type="button" class="card gallery-item" data-i="' + i + '" aria-label="Perbesar: ' + esc(g.title) + '"><img src="' + esc(g.image) + '" alt="' + esc(g.alt) + '" width="1200" height="840" loading="lazy"><span>' + esc(g.title) + "</span></button>";
+        return '<button type="button" class="card gallery-item" data-i="' + i + '" aria-label="Perbesar: ' + esc(g.title) + '"><img src="' + esc(g.image) + '" alt="' + esc(g.alt) + '" width="1200" height="840" loading="lazy"><span>' + esc(g.title) + (g.credit ? ' <small class="credit">· Foto: ' + esc(g.credit) + "</small>" : "") + "</span></button>";
       }).join("");
       $all(".chip", chips).forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-cat") === current ? "true" : "false"); });
     }
