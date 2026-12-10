@@ -135,8 +135,8 @@ window.SITE_DATA = {
       priceLabel: "Lihat menu di lokasi",
       capacity: null,
       features: ["Makanan & minuman", "Menu favorit: nasi goreng"],
-      image: "images/kafe.svg",
-      imageAlt: "Ilustrasi sementara kafe di The Edge Harau Glamping",
+      image: "images/foto/kafe-nasi-goreng.svg",
+      imageAlt: "Nasi goreng di meja kafe dengan halaman tenda dan tebing Harau di belakang",
       featured: false,
       bookable: false
     },
@@ -168,6 +168,10 @@ window.SITE_DATA = {
     { title: "Area api unggun", alt: "Area api unggun dengan bangku di depan deretan tenda", image: "images/foto/api-unggun.svg", category: "Aktivitas", credit: "@inggridmeijer" },
     { title: "Tenda dan tebing Harau", alt: "Halaman rumput, area api unggun, dan tenda dengan tebing Harau di belakang", image: "images/foto/tenda-tebing.svg", category: "Tenda", credit: "@ey.zzptri" },
     { title: "Interior tenda", alt: "Interior tenda dengan satu kasur besar dan dua kasur single berkepala jok kulit", image: "images/foto/interior-tenda.svg", category: "Tenda", credit: "Trisnanto Yuono (Google Maps)" },
+    { title: "Interior tenda berkelambu", alt: "Kasur dengan kelambu putih di dalam tenda, taman terlihat dari jendela", image: "images/foto/interior-tenda-2.svg", category: "Tenda", credit: "Arie Stephanie (Google Maps)" },
+    { title: "BBQ di panggangan arang", alt: "Ayam dan daging dipanggang di atas panggangan arang", image: "images/foto/bbq-panggangan.svg", category: "Kuliner", credit: "Aulia Candra (Google Maps)" },
+    { title: "Nasi goreng di kafe", alt: "Nasi goreng di meja kafe menghadap halaman tenda dan tebing", image: "images/foto/kafe-nasi-goreng.svg", category: "Kuliner", credit: "Tyara Daniela (Google Maps)" },
+    { title: "Kopi dari kafe", alt: "Secangkir kopi latte art di meja kayu", image: "images/foto/kafe-kopi.svg", category: "Kuliner", credit: "Rangga Harkaffi (Google Maps)" },
     { title: "Kolam renang", alt: "Foto sementara kolam renang", image: "images/kolam.svg", category: "Fasilitas", credit: "" },
     { title: "Paket BBQ", alt: "Nampan isian BBQ: sate, jagung, sosis, dan seafood siap dibakar", image: "images/foto/bbq.svg", category: "Kuliner", credit: "jelajahsumatra.com" }
   ],
