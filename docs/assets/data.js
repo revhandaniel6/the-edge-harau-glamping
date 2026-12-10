@@ -167,6 +167,7 @@ window.SITE_DATA = {
     { title: "Dek pemandangan", alt: "Dek pemandangan menghadap deretan tenda dan perbukitan Harau", image: "images/foto/dek-pemandangan.svg", category: "Alam", credit: "@inchestg_" },
     { title: "Area api unggun", alt: "Area api unggun dengan bangku di depan deretan tenda", image: "images/foto/api-unggun.svg", category: "Aktivitas", credit: "@inggridmeijer" },
     { title: "Tenda dan tebing Harau", alt: "Halaman rumput, area api unggun, dan tenda dengan tebing Harau di belakang", image: "images/foto/tenda-tebing.svg", category: "Tenda", credit: "@ey.zzptri" },
+    { title: "Interior tenda", alt: "Interior tenda dengan satu kasur besar dan dua kasur single berkepala jok kulit", image: "images/foto/interior-tenda.svg", category: "Tenda", credit: "Trisnanto Yuono (Google Maps)" },
     { title: "Kolam renang", alt: "Foto sementara kolam renang", image: "images/kolam.svg", category: "Fasilitas", credit: "" },
     { title: "BBQ di depan tenda", alt: "Foto sementara BBQ di depan tenda", image: "images/bbq.svg", category: "Kuliner", credit: "" }
   ],
