@@ -172,7 +172,6 @@ window.SITE_DATA = {
     { title: "BBQ di panggangan arang", alt: "Ayam dan daging dipanggang di atas panggangan arang", image: "images/foto/bbq-panggangan.svg", category: "Kuliner", credit: "Aulia Candra (Google Maps)" },
     { title: "Nasi goreng di kafe", alt: "Nasi goreng di meja kafe menghadap halaman tenda dan tebing", image: "images/foto/kafe-nasi-goreng.svg", category: "Kuliner", credit: "Tyara Daniela (Google Maps)" },
     { title: "Kopi dari kafe", alt: "Secangkir kopi latte art di meja kayu", image: "images/foto/kafe-kopi.svg", category: "Kuliner", credit: "Rangga Harkaffi (Google Maps)" },
-    { title: "Kolam renang", alt: "Foto sementara kolam renang", image: "images/kolam.svg", category: "Fasilitas", credit: "" },
     { title: "Paket BBQ", alt: "Nampan isian BBQ: sate, jagung, sosis, dan seafood siap dibakar", image: "images/foto/bbq.svg", category: "Kuliner", credit: "jelajahsumatra.com" }
   ],
 
